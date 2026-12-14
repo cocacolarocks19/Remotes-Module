@@ -1,4 +1,4 @@
-Remotes
+#Remotes
 A lightweight, strict-typed Roblox Luau remotes wrapper for RemoteEvent, UnreliableRemoteEvent, and RemoteFunction communication between the server and client.
 
 Features
